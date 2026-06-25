@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make re *)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(pdftotext subject.pdf -)"
+    ]
+  }
+}
